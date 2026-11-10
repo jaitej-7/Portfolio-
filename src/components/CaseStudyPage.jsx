@@ -49,10 +49,36 @@ const CaseStudyPage = () => {
     const project = projects.find(p => p.id === id);
 
     // Dynamic SEO for each case study
+    const projectUrl = `https://jaidesigner.netlify.app/project/${id}`;
+    const projectImage = project?.ogImage
+        ? `https://jaidesigner.netlify.app${project.ogImage}`
+        : 'https://jaidesigner.netlify.app/og-image.jpg';
+
+    const caseStudySchema = project ? {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": `${project.title} — UX Case Study`,
+        "author": {
+            "@type": "Person",
+            "name": "Jai Tej",
+            "url": "https://jaidesigner.netlify.app"
+        },
+        "url": projectUrl,
+        "description": project.description,
+        "keywords": `UX Design, Product Design, Case Study, ${project.category}, ${project.title}`,
+        "creator": {
+            "@type": "Person",
+            "name": "Jai Tej"
+        }
+    } : null;
+
     useSEO({
         title: project ? `${project.title} | Jai Portfolio` : 'Project Not Found | Jai Portfolio',
-        description: project ? project.description : 'UX Case study by Jai.',
-        url: `https://jaidesigner.netlify.app/project/${id}`
+        description: project ? project.description : 'UX Case study by Jai Tej.',
+        url: projectUrl,
+        image: projectImage,
+        type: 'article',
+        structuredData: caseStudySchema,
     });
 
     // Track scroll progress within the page
