@@ -4,7 +4,7 @@ import { Helmet } from 'react-helmet-async';
 const SEO = ({ title, description, keywords, image, url, type = 'website', structuredData }) => {
     const siteTitle = "Jai Tej | Product Designer & UX/UI Designer";
     const defaultDescription = "Portfolio of Jai Tej, a Product Designer specializing in enterprise SaaS, AI products, design systems, and intuitive digital experiences.";
-    const defaultKeywords = "Jai Tej, Product Designer, UX/UI Design, React Developer, Portfolio, Web Design, UX/UI Designer for hire, B2B SaaS Product Designer, Design Systems Expert, User Experience Designer, Interaction Designer, Figma Designer, Product Designer open to work, Mobile App Designer, Senior UI Designer, End-to-end Product Designer, User Research, Wireframing, Prototyping, Startup Product Designer, Strategic Design, Human-Centered Design, HireSync, GradArena, Enterprise UX, AI Designer";
+    const defaultKeywords = "Best UIUX Desinger in hyd, Best UIUX Designer in hyd, Best UI/UX Designer in Hyderabad, UI UX Designer Hyderabad, Product Designer Hyderabad, Jai Tej, Product Designer, UX/UI Design, React Developer, Portfolio, Web Design, UX/UI Designer for hire, B2B SaaS Product Designer, Design Systems Expert, User Experience Designer, Interaction Designer, Figma Designer, Product Designer open to work, Mobile App Designer, Senior UI Designer, End-to-end Product Designer, User Research, Wireframing, Prototyping, Startup Product Designer, Strategic Design, Human-Centered Design, HireSync, GradArena, Enterprise UX, AI Designer";
     const defaultImage = "https://jaidesigner.netlify.app/og-image.jpg";
     const siteUrl = "https://jaidesigner.netlify.app";
 
@@ -17,9 +17,14 @@ const SEO = ({ title, description, keywords, image, url, type = 'website', struc
         "@type": "Person",
         "name": "Jai Tej",
         "url": siteUrl,
-        "jobTitle": "Product Designer",
+        "jobTitle": "Product Designer & UI/UX Designer",
         "image": defaultImage,
         "description": defaultDescription,
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Hyderabad",
+            "addressCountry": "IN"
+        },
         "knowsAbout": [
             "UX Design", "UI Design", "Product Design", "Design Systems",
             "Figma", "React", "Enterprise SaaS", "AI Products", "User Research",
