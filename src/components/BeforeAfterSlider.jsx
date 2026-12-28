@@ -74,12 +74,12 @@ const BeforeAfterSlider = ({ beforeImage, afterImage, heightClass = "aspect-[16/
             </div>
 
             {/* Before Label (Left Side) */}
-            <div className="absolute top-3 left-3 bg-black/60 backdrop-blur-sm text-white text-[9px] font-bold uppercase tracking-widest px-2 py-0.5 rounded shadow-sm pointer-events-none">
+            <div className="absolute top-3 left-3 bg-black/75 backdrop-blur-sm text-white text-xs font-bold uppercase tracking-widest px-2.5 py-0.5 rounded shadow-sm pointer-events-none">
                 Before
             </div>
 
             {/* After Label (Right Side) */}
-            <div className="absolute top-3 right-3 bg-[#0077b6]/80 backdrop-blur-sm text-white text-[9px] font-bold uppercase tracking-widest px-2 py-0.5 rounded shadow-sm pointer-events-none">
+            <div className="absolute top-3 right-3 bg-[#0077b6]/90 backdrop-blur-sm text-white text-xs font-bold uppercase tracking-widest px-2.5 py-0.5 rounded shadow-sm pointer-events-none">
                 After
             </div>
         </div>

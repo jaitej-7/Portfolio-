@@ -8,22 +8,35 @@ import FadeUpText from './FadeUpText';
 const Work = () => {
     const scrollRef = useRef(null);
     const [activeIndex, setActiveIndex] = useState(0);
+    const [maxDots, setMaxDots] = useState(projects.length);
 
-    const handleScroll = () => {
-        if (!scrollRef.current) return;
-        const scrollPosition = scrollRef.current.scrollLeft;
-        // Dynamically calculate item width based on the container to support responsive sizes
-        const itemWidth = scrollRef.current.scrollWidth / projects.length;
-        const newIndex = Math.round(scrollPosition / itemWidth);
-        setActiveIndex(newIndex);
+    const updatePagination = () => {
+        const el = scrollRef.current;
+        if (!el) return;
+        const maxScroll = Math.max(0, el.scrollWidth - el.clientWidth);
+        const cardWidth = el.scrollWidth / projects.length;
+        // Number of meaningful scroll stops on this viewport
+        const stops = Math.max(1, Math.round(maxScroll / cardWidth) + 1);
+        setMaxDots(stops);
+        if (maxScroll <= 1) {
+            setActiveIndex(0);
+            return;
+        }
+        const progress = el.scrollLeft / maxScroll;
+        const newIndex = Math.round(progress * (stops - 1));
+        setActiveIndex(Math.max(0, Math.min(stops - 1, newIndex)));
     };
 
     useEffect(() => {
         const currentRef = scrollRef.current;
-        if (currentRef) {
-            currentRef.addEventListener('scroll', handleScroll);
-            return () => currentRef.removeEventListener('scroll', handleScroll);
-        }
+        if (!currentRef) return;
+        updatePagination();
+        currentRef.addEventListener('scroll', updatePagination, { passive: true });
+        window.addEventListener('resize', updatePagination);
+        return () => {
+            currentRef.removeEventListener('scroll', updatePagination);
+            window.removeEventListener('resize', updatePagination);
+        };
     }, []);
 
     const scroll = (direction) => {
@@ -47,8 +60,8 @@ const Work = () => {
                     delay={0.2}
                 />
                 <p className="work-subtitle">
-                    Every project I take on follows a five-step process—empathy, definition, ideation, design, and prototyping—<br className="hidden md:block" />
-                    that helps me uncover insights, shape concepts, and build intuitive digital products.
+                    Selected case studies across enterprise SaaS, AI recruitment, EdTech, and design systems.<br className="hidden md:block" />
+                    Each one covers the research, tradeoffs, and measurable outcome.
                 </p>
             </div>
 
@@ -95,21 +108,27 @@ const Work = () => {
                 </button>
             </div>
 
-            <div className="flex justify-center items-center gap-2 mt-8 mb-24 md:mb-12">
-                {projects.map((_, idx) => (
-                    <button
-                        key={idx}
-                        onClick={() => {
-                            if (scrollRef.current) {
-                                const itemWidth = scrollRef.current.scrollWidth / projects.length;
-                                scrollRef.current.scrollTo({ left: idx * itemWidth, behavior: 'smooth' });
-                            }
-                        }}
-                        className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${activeIndex === idx ? 'bg-[#0077b6] w-8' : 'bg-gray-300 hover:bg-gray-400'}`}
-                        aria-label={`Go to slide ${idx + 1}`}
-                    />
-                ))}
-            </div>
+            {maxDots > 1 && (
+                <div className="flex justify-center items-center gap-2 mt-8 mb-24 md:mb-12">
+                    {Array.from({ length: maxDots }).map((_, idx) => (
+                        <button
+                            key={idx}
+                            onClick={() => {
+                                const el = scrollRef.current;
+                                if (el) {
+                                    const maxScroll = Math.max(0, el.scrollWidth - el.clientWidth);
+                                    const targetLeft = maxDots > 1 ? (idx / (maxDots - 1)) * maxScroll : 0;
+                                    el.scrollTo({ left: targetLeft, behavior: 'smooth' });
+                                    setActiveIndex(idx);
+                                }
+                            }}
+                            className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${activeIndex === idx ? 'bg-[#0077b6] w-8' : 'bg-gray-300 hover:bg-gray-400 w-2.5'}`}
+                            aria-label={`Go to slide ${idx + 1}`}
+                            aria-current={activeIndex === idx ? 'true' : undefined}
+                        />
+                    ))}
+                </div>
+            )}
         </section>
     );
 };

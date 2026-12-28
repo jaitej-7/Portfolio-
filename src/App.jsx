@@ -1,8 +1,9 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, Suspense, lazy } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import CanvasHome from './components/CanvasHome';
-import CaseStudyPage from './components/CaseStudyPage';
 import Clarity from '@microsoft/clarity';
+
+const CaseStudyPage = lazy(() => import('./components/CaseStudyPage'));
 
 const App = () => {
   useEffect(() => {
@@ -11,10 +12,12 @@ const App = () => {
   }, []);
 
   return (
-    <Routes>
-      <Route path="/" element={<CanvasHome />} />
-      <Route path="/project/:id" element={<CaseStudyPage />} />
-    </Routes>
+    <Suspense fallback={<div className="w-full h-screen flex items-center justify-center bg-white text-gray-500 text-sm">Loading...</div>}>
+      <Routes>
+        <Route path="/" element={<CanvasHome />} />
+        <Route path="/project/:id" element={<CaseStudyPage />} />
+      </Routes>
+    </Suspense>
   );
 }
 

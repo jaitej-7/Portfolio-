@@ -1,21 +1,21 @@
-import GridImg from '../assets/Grid.jpg';
-import QuantumImg from '../assets/Quantum Design system.jpg';
-import QuantumVarsImg from '../assets/Variables setup in Figma Console.png';
-import QuantumComponentsImg from '../assets/omponetsitems.png';
-import GradArenaImg from '../assets/GradArena.jpg';
-import HireSyncMockupImg from '../assets/hiresync_mockup.png';
-import HireSyncEmpathyMap from '../assets/hiresync_empathy_map.jpg';
+import GridImg from '../assets/Grid.webp';
+import QuantumImg from '../assets/Quantum Design system.webp';
+import QuantumVarsImg from '../assets/Variables setup in Figma Console.webp';
+import QuantumComponentsImg from '../assets/omponetsitems.webp';
+import GradArenaImg from '../assets/GradArena.webp';
+import HireSyncMockupImg from '../assets/hiresync_mockup.webp';
+import HireSyncEmpathyMap from '../assets/hiresync_empathy_map.webp';
 
-import HireSyncWireframesImg from '../assets/hiresync_wireframes.jpg';
-import Case1AfterImg from '../assets/hiresync/Case-1 after.png';
-import Case2Img from '../assets/hiresync/Case 2.png';
-import Case3Img from '../assets/hiresync/Case-3.png';
-import Case4Img from '../assets/hiresync/Case 04.png';
-import AITrustImg from '../assets/hiresync/Designing for AI Trust.png';
-import WebsiteImg from '../assets/hiresync/Website.png';
-import Quantum3TierImg from '../assets/3-tire-arichiture-design-system-figma.png';
-import QuantumComponentsSetupImg from '../assets/quantum_components_setup.png';
-import QuantumUIAuditImg from '../assets/UI-audit-inconsistency-UX-Design.png';
+import HireSyncWireframesImg from '../assets/hiresync_wireframes.webp';
+import Case1AfterImg from '../assets/hiresync/Case-1 after.webp';
+import Case2Img from '../assets/hiresync/Case 2.webp';
+import Case3Img from '../assets/hiresync/Case-3.webp';
+import Case4Img from '../assets/hiresync/Case 04.webp';
+import AITrustImg from '../assets/hiresync/Designing for AI Trust.webp';
+import WebsiteImg from '../assets/hiresync/Website.webp';
+import Quantum3TierImg from '../assets/3-tire-arichiture-design-system-figma.webp';
+import QuantumComponentsSetupImg from '../assets/quantum_components_setup.webp';
+import QuantumUIAuditImg from '../assets/UI-audit-inconsistency-UX-Design.webp';
 // import SmartAIHRImg from '../assets/SmartAIHR.png';
 // import KrishitantrickImg from '../assets/Krishitantrick.png';
 export const projects = [
@@ -23,77 +23,70 @@ export const projects = [
         id: "quantum",
         image: QuantumImg,
         title: "Quantum Design System",
-        category: "Design Systems • Infrastructure",
-        tagline: "Building the single source of truth for design — scaling 5 products without breaking a pixel.",
-        description: "A high-performance design foundation created to ensure consistency, speed, and clarity across a multi-product ecosystem.",
+        category: "Design Systems, Infrastructure",
+        tagline: "Scaling 5 products from one shared Figma system",
+        description: "A tokenized Figma design system that unified 5+ products, cut dev time by 70%, and brought WCAG AA compliance out of the box.",
         role: "Design System Lead",
         timeline: "Ongoing (Est. 2024)",
-        goal: "Establish a centralized, scalable design system that eliminates visual inconsistency, accelerates development, and supports multi-brand theming across a growing product suite.",
-        challenge: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">Context & The Core Problem</h4>
-As our product suite expanded, design debt accumulated rapidly. Teams were building components in silos, leading to a <mark>40% variance in visual styles</mark> and doubling developer implementation time due to fragmented user experiences.
+        goal: "Replace siloed UI components with one scalable, multi-brand design system.",
+        challenge: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">The Problem</h4>
+As the product suite grew, teams built components in silos. That created a <mark>40% variance in visual styles</mark> and doubled developer build time.
+
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">Who Felt It</h4>
+• <mark>Designers:</mark> Kept rebuilding the same buttons, inputs, and cards.
+• <mark>Developers:</mark> Got vague specs with no reusable code.
+• <mark>Users:</mark> Saw inconsistent patterns moving between products.
 
 <h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">The Goal</h4>
-Establish a definitive centralized source of truth — a design system that is robust, highly organized, and natively supports <mark>multi-platform responsiveness and future multi-brand scalability</mark>.
+Build one source of truth in Figma that supports responsive layouts, future brand themes, and <mark>WCAG AA compliance</mark> across 2,000+ components.`,
+        solution: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">How We Built It</h4>
+Built from the ground up using Figma variables, modes, and strict component properties.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">Target Users & Pain Points</h4>
-• <mark>Designers:</mark> High cognitive load from constantly recreating UI elements and managing inconsistencies.
-• <mark>Developers:</mark> Frustrated by vague specifications, lack of reusable code, and bottlenecked handoff processes.
-• <mark>End Users:</mark> Suffer from jarring transitions and inconsistent UI patterns across the platform.
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">1. 3-Tier Variable Architecture</h4>
+Created <mark>300 connected variables across 4 collections</mark>: Brands (142), Alias (79), Mapping (39), and Responsive (40).
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">UX & Technical Challenges</h4>
-• Architecting a massive variable system that scales seamlessly without becoming overly complex.
-• Ensuring <mark>strict WCAG AA compliance</mark> across a library of over 2,000 components.`,
-        solution: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">The Process & Architecture</h4>
-I developed the Quantum Design System from the ground up, heavily leveraging Figma's advanced variables, modes, and component properties to create a bulletproof foundation.
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">2. Type &amp; Spacing Scale</h4>
+Mapped headings and body sizes directly to variables, plus a consistent 1px–64px spacing scale so designers stop guessing pixel values.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">1. Variable Architecture & Token Strategy</h4>
-Implemented a strict multi-tier token architecture comprising <mark>300 interconnected variables across 4 collections</mark>: Brands (142), Alias (79), Mapping (39), and Responsive (40).
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">3. Component Library</h4>
+Scaled to <mark>2,288 components</mark> organized into <mark>916 component sets</mark>, built strictly from reusable atomic parts.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">2. Typography & Spatial System</h4>
-Established a fluid typographic scale mapped directly to variables (h1–h6, body sm/md/lg). Built a rigid mathematical spatial scale ranging from 1px to 64px, categorizing spatial relationships semantically to eliminate guesswork.
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">4. Responsive Modes</h4>
+Used Figma Modes (Desktop, Tablet, Mobile) so breakpoints, grids, and spacing adapt automatically.`,
+        decisions: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">Key Decisions</h4>
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">3. Atomic Component Library</h4>
-Scaled the system to an impressive <mark>2,288 components</mark> meticulously organized into <mark>916 component sets</mark>. I strictly adhered to atomic design principles, ensuring complex interactive components were built reliably from foundational atoms.
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">1. Three-Tier Tokens</h4>
+Separated variables into Brands, Alias, and Mapping. Swapping a brand theme now means updating mappings instead of editing individual components.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">4. Responsive Layout Automation</h4>
-Utilized Figma Modes (Desktop, Tablet, Mobile) to fluidly adjust breakpoints, grids, margins, and gutters based on the frame context, automating responsive behavior for designers.`,
-        decisions: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">Key Decisions & Trade-offs</h4>
-
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">1. Three-Tier Token Architecture</h4>
-Decision: Separated variables into Brands, Alias, and Mapping collections.
-Why: While initially complex to set up, this separation means that <mark>implementing a new brand theme</mark> is now a matter of mapping variables, rather than touching individual components.
-
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">2. Semantic vs. Literal Naming</h4>
-Decision: Used semantic names (e.g., \`surface/primary\`, \`text/action\`) instead of literal hex values or color names.
-Why: <mark>Semantic naming bridges the gap</mark> between design and development, ensuring intent is clear and scalable.
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">2. Semantic Naming</h4>
+Named tokens by purpose (like \`surface/primary\` and \`text/action\`) instead of raw hex values so Figma matches React/CSS code cleanly.
 
 <h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">3. Strict Component Properties</h4>
-Decision: Heavy reliance on boolean, text, and variant properties within Figma.
-Why: Reduced the number of detached instances and <mark>forced designers to use the system</mark> as intended, maintaining consistency.`,
+Used boolean, text, and variant properties to cut down detached instances and keep everyone using the system correctly.`,
         placeholders: {
             challenge: `img:${QuantumUIAuditImg}`,
             solution: `img:${Quantum3TierImg}`,
             decisions: `img:${QuantumComponentsSetupImg}`
         },
         features: [
-            { title: "Multi-Tier Variables", description: "300 variables across Brands, Alias, Mapping, and Responsive collections for ultimate scalability." },
-            { title: "Massive Component Library", description: "2,288 components and 916 variants, all built with atomic precision." },
-            { title: "Automated Responsiveness", description: "Figma modes drive fluid adjustments for Desktop, Tablet, and Mobile layouts." },
-            { title: "Semantic Token System", description: "Design intent is hardcoded into the naming conventions, drastically reducing handoff friction." },
-            { title: "Accessibility Built-In", description: "Color contrast and sizing inherently meet WCAG AA standards across the ecosystem." },
-            { title: "Dynamic Iconography", description: "A robust set of functional icons mapped perfectly to tokenized color states." }
+            { title: "3-Tier Variables", description: "300 variables across Brands, Alias, Mapping, and Responsive collections." },
+            { title: "Component Library", description: "2,288 components organized into 916 component sets." },
+            { title: "Responsive Modes", description: "Desktop, Tablet, and Mobile layouts adapt automatically via Figma Modes." },
+            { title: "Semantic Tokens", description: "Purpose-based naming that maps cleanly to CSS and React." },
+            { title: "WCAG AA Contrast", description: "Color and sizing tokens pass accessibility checks out of the box." },
+            { title: "Tokenized Icons", description: "Consistent icon set wired directly to semantic color states." }
         ],
         useCases: [
             {
-                title: "The 3-Tier Token Architecture",
-                complexContext: "Every product team was defining their own colors and spacing locally. When a brand refresh happened, it required manually hunting down hundreds of individual component overrides across 5 products.",
-                simpleSolution: "I designed a layered token system — Brand tokens define raw values, Alias tokens assign semantic meaning, and Mapping tokens apply them to components. A full brand theme swap now takes minutes, not weeks.",
+                title: "Swapping Themes in Minutes",
+                complexContext: "Each product team defined colors and spacing locally. A brand refresh meant manually updating hundreds of overrides across 5 products.",
+                simpleSolution: "With Brand, Alias, and Mapping token layers, a full theme swap now takes minutes instead of weeks.",
                 image: Quantum3TierImg
             },
             {
-                title: "Automated Responsive Layouts",
-                complexContext: "Designers were manually duplicating frames for every screen size, creating three separate files for Desktop, Tablet, and Mobile — each drifting out of sync over time.",
-                simpleSolution: "I used Figma Modes to bind spacing, grid gutters, and component sizes to responsive variables. A single component now adapts across all three breakpoints automatically — no duplication, no drift.",
+                title: "One Frame for Every Breakpoint",
+                complexContext: "Designers duplicated screens for Desktop, Tablet, and Mobile, and the three versions quickly drifted out of sync.",
+                simpleSolution: "Binding spacing and grids to Figma Modes lets a single component adapt across all three breakpoints automatically.",
                 image: QuantumComponentsSetupImg
             }
         ],
@@ -102,124 +95,112 @@ Why: Reduced the number of detached instances and <mark>forced designers to use 
             QuantumComponentsImg
         ],
         impact: [
-            "70% Faster development for new features and product updates",
-            "100% Visual consistency guaranteed across 5+ independent products",
-            "30% Reduction in designer-to-developer handoff time",
-            "WCAG AA standards met platform-wide out of the box"
+            "70% faster development for new features",
+            "100% visual consistency across 5+ products",
+            "30% faster designer-to-developer handoff",
+            "WCAG AA contrast built in out of the box"
         ],
-        learnings: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">Reflections & Key Takeaways</h4>
-1. <mark>Architecture is Everything:</mark> Investing time upfront to design a rigorous 3-tier variable system saved hundreds of hours when implementing new themes.
-2. <mark>Adoption Requires Education:</mark> A design system is useless if teams don't leverage it. Creating comprehensive documentation and hosting integration workshops proved just as critical as building the components themselves.
-3. <mark>Developer Alignment:</mark> Bringing developers into the token naming conversation early ensured that Figma variables mirrored the actual CSS/React architecture perfectly.
+        learnings: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">Key Takeaways</h4>
+1. <mark>Start With Token Architecture:</mark> Planning the 3-tier variable setup upfront saved hundreds of hours later.
+2. <mark>Adoption Needs Docs:</mark> Clear documentation and short team workshops mattered just as much as the components themselves.
+3. <mark>Name Tokens With Devs:</mark> Involving engineers early kept Figma variables aligned with the actual CSS/React codebase.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">What I'd Do Differently</h4>
-If I were to start over, I would have integrated a design token export plugin earlier in the process to automate the sync between Figma and our GitHub repositories, rather than relying on manual updates during the initial rollout phase.`,
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">Next Time</h4>
+I would add automated Figma-to-GitHub token syncing earlier instead of updating tokens manually during rollout.`,
         link: "https://www.figma.com/proto/SFp3cT2KQ3c9Hhx30Y0OhV/Portfolio?page-id=0%3A1&node-id=100-193"
     },
     {
         id: "hiresync",
         image: HireSyncMockupImg,
         title: "G A HireSync",
-        category: "Enterprise SaaS • AI Recruitment",
-        tagline: "Designing high-impact screens to minimize cognitive load, streamline scheduling, and improve efficiency.",
-        description: "Designing the enterprise recruitment workspace — optimizing candidate submittals, reducing visual clutter, and streamlining multi-party scheduling.",
-        role: "Lead UX Architect & Product Designer",
+        category: "Enterprise SaaS, AI Recruitment",
+        tagline: "Making enterprise hiring faster, clearer, and easier to navigate.",
+        description: "Redesigned a recruitment platform for 5 user roles — cutting clutter, speeding up candidate screening, and making AI scores easy to trust.",
+        role: "Lead Product Designer",
         timeline: "12 Weeks",
-        goal: "Build a frictionless hiring experience for all five user roles inside a single enterprise platform.",
-        challenge: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">Context & The Core Problem</h4>
-Having five distinct user journeys within a single platform led to <mark>information clutter</mark> and <mark>workflow fragmentation</mark>. Users suffered from list-to-detail "ping-pong" navigation, decision fatigue, and scheduling friction.
+        goal: "Simplify hiring workflows for 5 user roles inside one clean workspace.",
+        challenge: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">The Problem</h4>
+Five different user roles shared one cluttered platform. Recruiters constantly jumped between screens, struggled with dense data, and wasted time scheduling interviews.
 
 <h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">The Goal</h4>
-Design high-impact screens to minimize cognitive load, streamline scheduling, and improve overall candidate submittal-to-hire efficiency.`,
-        solution: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">The UX Process & Discovery</h4>
-I led the end-to-end design process, collaborating closely with PMs and Engineering. We started with <mark>generative research</mark> to map the recruiter's journey.
+Cut visual clutter, speed up candidate submissions, and make every workflow easy to scan and act on.`,
+        solution: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">How We Solved It</h4>
+I led the UX end-to-end with PMs and engineers, keeping the process simple and focused on real recruiter habits.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">1. Generative Research & Journey Mapping</h4>
-Conducted <mark>12 semi-structured interviews</mark> with agency recruiters. We mapped their daily workflow and discovered that the biggest drop-off in efficiency occurred during the "Screening" phase due to scattered data.
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">1. Research</h4>
+Interviewed <mark>12 recruiters</mark> and found the biggest slowdown happened during screening because candidate data was scattered everywhere.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">2. Information Architecture (IA)</h4>
-Enterprise tools often fail due to poor navigation. I conducted an <mark>open card sorting session</mark> to reorganize the platform’s IA. We flattened the hierarchy, ensuring that Pipeline, Candidates, and AI Tools were accessible within one click from the Dashboard.
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">2. Simpler Navigation</h4>
+Ran card sorting to flatten the menu. Pipeline, Candidates, and AI Tools are now <mark>one click away</mark> from the dashboard.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">3. Wireframing & Rapid Prototyping</h4>
-Created low-fidelity wireframes to test layout structures for the Candidate Pipeline. We explored various list views and high-density data tables to accommodate bulk actions.
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">3. Testing & Pivot</h4>
+Tested prototypes with 5 recruiters. They ignored the separate "AI Insights" tab, so we moved AI suggestions <mark>directly inside each candidate card</mark>.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">4. Usability Testing & Iteration</h4>
-Tested mid-fi prototypes with 5 recruiters. 
-Insight: Users ignored the standalone "AI Insights" tab. 
-Pivot: We shifted to a <mark>"Contextual AI"</mark> model, embedding AI recommendations directly inside the candidate profile card.
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">4. Fast Iteration</h4>
+Shipped quick UI fixes directly in sprints, tested multi-party flows with managers before coding, and designed clear loading states for AI match scores.`,
+        decisions: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">Key Decisions</h4>
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">5. Context-Driven Agile UX Framework</h4>
-In a high-velocity product team, a rigid linear process is impractical. Instead, we dynamically adapted across three distinct sprint types:
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">1. Data Tables over Kanban</h4>
+Enterprise recruiters manage hundreds of candidates at once. Clean, filterable tables with bulk actions beat Kanban boards for speed.
 
-• <mark>Track A (Quick-Win Heuristics):</mark> Implemented on high-density grids and tabular data rows. Audited screens directly against Nielsen's Usability Heuristics. Instantly updated sizing configurations, standardized spacing/radius tokens, and expanded clickable targets to 44x44px on mobile inside the active development sprint.
-• <mark>Track B (Iterative Design & Test):</mark> Applied to multi-party workflows like the Interview Scheduler. Generated rapid wireframe prototypes, validated them via quick feedback interviews with recruiting managers, and refined the layouts in collaborative design iterations before developers wrote a single line of production code.
-• <mark>Track C (Technical Feasibility):</mark> Applied to intelligent widgets like the Match Fit Gauge. Partnered with developers in technical backlog sprints to understand LLM processing latencies. This shaped how we designed loading animations (pulsing status loader steps instead of generic spin wheels) to keep user expectations clear.`,
-        decisions: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">Key UX Decisions & Trade-offs</h4>
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">2. Explainable AI Scores</h4>
+Added a simple <mark>"Why this score?"</mark> tooltip showing matched keywords. Showing the reasoning increased AI feature adoption by <mark>40%</mark>.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">1. High-Density Data Tables over Kanban</h4>
-Decision: We opted for a <mark>powerful, high-density Table View</mark> as the primary pipeline interface.
-Why: While Kanban is visually appealing for stages, enterprise recruiters handle massive candidate pools. We found that data tables with robust filtering, sticky headers, and inline bulk actions drastically improved sorting speed for power users.
-
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">2. Transparent AI (Building Trust)</h4>
-Decision: AI skill-match scores are accompanied by a "Why this score?" tooltip showing the exact extracted keywords.
-Why: Recruiters won't trust an AI black box. <mark>Exposing the AI's reasoning</mark> increased feature adoption by 40%.
-
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">3. The Design System (Accessibility First)</h4>
-Decision: Built a strict atomic design system using Figma variables.
-Why: <mark>Enterprise dashboards demand high data density</mark>. We used Inter for legibility, ensured WCAG AA compliance for all text contrasts, and established a consistent spacing system (4pt grid) to make dense tables readable.`,
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">3. Accessible Design System</h4>
+Used Inter typography, WCAG AA contrast, and a 4pt spacing grid in Figma so dense screens stay comfortable to read.`,
         placeholders: {
             challenge: `img:${HireSyncEmpathyMap}`
         },
         uxLaws: [
             {
                 law: "Miller's Law & Jakob's Law",
-                context: "The Recruiter's Active Jobs Board",
-                problem: "Recruiters scanned a list of dozens of active jobs, each displaying client names, locations, vacancy counts, and team sizes, resulting in massive visual clutter and search fatigue.",
-                solution: "Grouped job boards into expandable tab screens (e.g. Tech, Marketing, Sales), keeping the scanning choice count within 7±2 items. Aligned the sorting headers and filters with conventions recruiters already know from tools like LinkedIn Recruiter.",
-                reduction: "40% Visual Search Time by chunking information and eliminating list-to-detail navigation search cycles.",
+                context: "Active Jobs Board",
+                problem: "Dozens of job cards showed too many details at once, making it hard to scan.",
+                solution: "Grouped jobs into simple category tabs (Tech, Marketing, Sales) with familiar sorting and filter controls.",
+                reduction: "40% faster visual search time.",
                 image: Case1AfterImg
             },
             {
                 law: "Zeigarnik Effect & Hick's Law",
-                context: "Send Profiles / Resume Send",
-                problem: "When forwarding shortlisted candidates to clients, recruiters suffered from high manual effort—manually drafting candidate bios, managing multiple resume attachments, and select-hunting contact details from disorganized lists.",
-                solution: "Designed a unified submission panel that auto-compiles candidate highlights, links matched resume versions, and exposes quick-select client cards to let recruiters trigger submissions instantly.",
-                reduction: "2.5x Faster candidate submissions to clients, eliminating email copy-paste cycles and attachment mismatch errors.",
+                context: "Send Profiles to Clients",
+                problem: "Recruiters copied bios, attached resumes, and searched for client contacts by hand.",
+                solution: "Built one unified send panel that pulls candidate highlights, links the right resume, and lets recruiters send in seconds.",
+                reduction: "2.5x faster candidate submissions.",
                 image: Case2Img
             },
             {
-                law: "Aesthetic-Usability Effect & Miller's Law",
-                context: "Client Batch Review & Shortlisting",
-                problem: "Clients suffered from comparison fatigue when reviewing multiple candidates side-by-side, forced to hold skill matrices in active memory.",
-                solution: "Restricted the side-by-side comparison matrix to a maximum of 3 profiles simultaneously to stay within working memory limits. Designed clean SVG match gauges (with red-to-green semantic color bands) to make candidate fit indices immediately scannable.",
-                reduction: "30% Reduction in decision fatigue by offloading candidate comparisons to instant, highly polished visual status indicators.",
+                law: "Aesthetic-Usability & Miller's Law",
+                context: "Client Shortlisting",
+                problem: "Comparing too many candidates side-by-side caused decision fatigue.",
+                solution: "Capped side-by-side comparisons at 3 profiles with clear color-coded match gauges.",
+                reduction: "30% less decision fatigue.",
                 image: Case3Img
             },
             {
-                law: "Law of Common Region, Hick's Law & Fitts's Law",
-                context: "Manager Requisitions & Workload Allocation",
-                problem: "Managers struggled to track inactive requisitions and reallocate recruiter workloads without context switching, causing delayed actions.",
-                solution: "Grouped requisitions inside clear boundary cards containing client-specific colored header bands. Refactored the workload reassignment modal to dynamically list only the top 3 recommended recruiters based on sector match. Scaled all modal action buttons to a 44px height positioned at the bottom-right for quick pointer targets.",
-                reduction: "50% Fewer click paths required to reassign tasks, simplifying recruiter workload balancing to a single modal action.",
+                law: "Common Region & Fitts's Law",
+                context: "Manager Workload Allocation",
+                problem: "Managers struggled to spot stalled jobs and reassign recruiters quickly.",
+                solution: "Grouped jobs inside clear cards, suggested only the top 3 matching recruiters, and enlarged action buttons to 44px.",
+                reduction: "50% fewer clicks to reassign tasks.",
                 image: Case4Img
             }
         ],
         features: [
-            { title: "Unified Interview Scheduler", description: "Designed daily calendar slot heights to a minimum of 44px on mobile and modeled the navigation on standard layouts to reduce scheduling error rates by 45%." },
-            { title: "Multi-Step Onboarding Flow", description: "Split the complex client signup process into a multi-step setup flow utilizing progressive disclosure, decreasing onboarding drop-offs by 35%." },
-            { title: "Proximity Notification Panel", description: "Positioned high-importance action links adjacent to descriptions and grouped status messages to reduce target acquisition times by 60%." }
+            { title: "Interview Scheduler", description: "Clear calendar slots with 44px mobile touch targets — cut booking errors by 45%." },
+            { title: "Guided Onboarding", description: "Broke client signup into short, simple steps — reduced drop-off by 35%." },
+            { title: "Actionable Notifications", description: "Placed key actions right next to each alert — cut response time by 60%." }
         ],
         useCases: [
             {
-                title: "Simplifying the Candidate Pipeline",
-                complexContext: "Enterprise recruiters often juggle 15+ open tabs just to cross-reference candidate resumes, technical scores, and email threads for a single role. The cognitive load was massive.",
-                simpleSolution: "I designed a split-screen High-Density Pipeline Table with an embedded Contextual AI panel. Now, recruiters can view the candidate's resume, AI skill-match breakdown, and action items all within a single, unified scrollable view—eliminating tab fatigue.",
+                title: "One View for the Whole Pipeline",
+                complexContext: "Recruiters kept 15+ tabs open to check resumes, scores, and emails for a single role.",
+                simpleSolution: "Designed a split-screen table with an embedded AI panel so resumes, match breakdowns, and actions live in one view.",
                 image: Case1AfterImg
             },
             {
-                title: "Designing for AI Trust",
-                complexContext: "Our initial testing revealed a critical problem: recruiters didn't trust the AI. They saw a '95% Match' score but assumed it was a flawed black-box algorithm and ignored it.",
-                simpleSolution: "I designed the AI scoring component to prioritize transparency. By adding a 'Why this score?' interaction that highlights exact keyword matches directly on the candidate's parsed resume, AI feature adoption increased by 40%.",
+                title: "Making AI Easy to Trust",
+                complexContext: "Recruiters ignored '95% Match' scores because they couldn't tell how the AI calculated them.",
+                simpleSolution: "Added a 'Why this score?' breakdown that highlights matched keywords right on the resume — boosting AI adoption by 40%.",
                 image: AITrustImg
             }
         ],
@@ -230,26 +211,26 @@ Why: <mark>Enterprise dashboards demand high data density</mark>. We used Inter 
             Case4Img
         ],
         impact: [
-            "35% Reduction in onboarding drop-off via progressive disclosure",
-            "2.5x Faster resume submissions to clients via unified send panel",
-            "45% Fewer calendar booking errors via scaled touch targets",
-            "40% Reduction in overall time-to-screen per candidate",
-            "85% Positive System Usability Scale (SUS) Score in beta"
+            "35% less onboarding drop-off",
+            "2.5x faster resume submissions",
+            "45% fewer calendar booking errors",
+            "40% faster candidate screening",
+            "85% positive SUS score in beta"
         ],
-        learnings: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">Reflections & Key Takeaways</h4>
-1. <mark>Enterprise UX is about Density & Clarity:</mark> Consumer apps favor whitespace; enterprise apps demand data density. The challenge was balancing scannability with comprehensive data.
-2. <mark>Trust is the UX of AI:</mark> If users don't understand how the AI generated a result, they won't use it. Designing for AI requires designing for transparency.
-3. <mark>Bridging the Gap:</mark> I also took on the frontend development for the HireSync website, using Antigravity to accelerate the engineering process. Being able to execute my own designs in code removes handoff friction and guarantees the live site looks exactly like the prototype.
+        learnings: `<h4 class="text-xl font-extrabold text-gray-900 mb-2">Key Takeaways</h4>
+1. <mark>Balance Density with Clarity:</mark> Power users need data, not empty space — good grouping keeps it readable.
+2. <mark>Trust Makes AI Useful:</mark> Users skip AI results they can't understand. Simple explanations drive adoption.
+3. <mark>Design + Code Together:</mark> Building the HireSync website frontend myself removed handoff friction and kept the final product true to the design.
 
-<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">What I'd Do Differently</h4>
-If I had more time, I would have conducted deeper longitudinal testing (diary studies) to see how recruiters use the tool over a full month-long hiring cycle, rather than just task-based usability testing.`
+<h4 class="text-xl font-extrabold text-gray-900 mt-6 mb-2">Next Time</h4>
+I would run month-long diary studies to see how recruiters use the tool across a full hiring cycle.`
     },
     {
         id: "gradarena",
         image: GradArenaImg,
         title: "GradArena",
-        category: "EdTech • AI Assessment",
-        tagline: "Empowering the Next Generation of Talent",
+        category: "EdTech, AI Assessment",
+        tagline: "Calm, secure online proctoring built for high-stakes student exams",
         description: "An AI-based proctored assessment platform designed to conduct secure, scalable online tests for students and graduates.",
         role: "Product Designer & Frontend Developer",
         timeline: "4 Months",

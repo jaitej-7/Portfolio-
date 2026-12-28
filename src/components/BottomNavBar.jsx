@@ -64,7 +64,7 @@ const BottomNavBar = ({ onNavigate, onZoomIn, onZoomOut, onZoomReset, currentSca
                                 `}
                             >
                                 {/* Tooltip (Desktop Only) */}
-                                <span className="hidden md:block absolute -top-10 left-1/2 -translate-x-1/2 bg-gray-900 text-white text-[11px] font-medium px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap shadow-md z-50">
+                                <span className="hidden md:block absolute -top-10 left-1/2 -translate-x-1/2 bg-gray-900 text-white text-xs font-medium px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap shadow-md z-50">
                                     {item.label}
                                     <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 rotate-45"></span>
                                 </span>
@@ -99,7 +99,7 @@ const BottomNavBar = ({ onNavigate, onZoomIn, onZoomOut, onZoomReset, currentSca
                     >
                         <RotateCcw size={16} strokeWidth={2} />
                         {/* Tooltip for Reset */}
-                        <span className="absolute -top-10 left-1/2 -translate-x-1/2 bg-gray-900 text-white text-[11px] font-medium px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap shadow-md z-50">
+                        <span className="absolute -top-10 left-1/2 -translate-x-1/2 bg-gray-900 text-white text-xs font-medium px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap shadow-md z-50">
                             Reset Zoom
                             <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 rotate-45"></span>
                         </span>
@@ -143,7 +143,7 @@ const BottomNavBar = ({ onNavigate, onZoomIn, onZoomOut, onZoomReset, currentSca
                             <h3 className="text-xs font-semibold text-gray-800 mb-1.5 flex items-center gap-1.5">
                                 <HelpCircle size={12} strokeWidth={2.5} /> Navigation Guide
                             </h3>
-                            <ul className="text-[11px] text-gray-500 space-y-1 list-disc pl-4 leading-relaxed">
+                            <ul className="text-xs text-gray-600 space-y-1 list-disc pl-4 leading-relaxed">
                                 <li>Use the <strong>Menu</strong> to jump to specific sections.</li>
                                 <li>Use <strong>Zoom</strong> controls to adjust your view.</li>
                             </ul>

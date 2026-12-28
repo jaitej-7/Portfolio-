@@ -8,16 +8,15 @@ const Contact = () => {
 
             <div className="contact-content">
                 <h2 className="contact-title">
-                    Let’s build something that actually works.
+                    Let’s talk about your next product
                 </h2>
 
                 <p className="contact-subtitle">
-                    I’m always open to meaningful conversations — whether it’s a product challenge, a design
-                    collaboration, or just a thoughtful discussion about UX and systems.
+                    Open to full-time product design roles and focused collaborations on SaaS, AI tools, or design systems.
                 </p>
 
                 <a href="mailto:jaitej790@gmail.com" className="contact-cta">
-                    Let’s talk product <span aria-hidden="true">→</span>
+                    Email me <span aria-hidden="true">→</span>
                 </a>
             </div>
 

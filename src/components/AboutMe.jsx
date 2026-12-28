@@ -1,6 +1,6 @@
 import React from 'react';
 import './AboutMe.css';
-import JaiImage from '../assets/jai.png';
+import JaiImage from '../assets/jai.webp';
 
 const AboutMe = () => {
     return (
@@ -20,14 +20,14 @@ const AboutMe = () => {
             {/* Right Column: Content */}
             <div className="content-wrapper">
                 <h2 className="about-headline">
-                    I’m Jai Tej — shaped by tech, <br className="hidden md:block" />
-                    inspired by people, driven by <br className="hidden md:block" />
-                    design.
+                    I’m Jai Tej, a product designer <br className="hidden md:block" />
+                    building clear software for <br className="hidden md:block" />
+                    complex teams
                 </h2>
                 <p className="about-description">
-                    I’m a UI/UX & Product Designer based in Hyderabad who believes in calm interfaces, intentional choices,
-                    and designs that guide without noise. Every project I take on carries
-                    a piece of my journey — and if you look closely, you’ll see it.
+                    I’m a UI/UX &amp; Product Designer based in Hyderabad focused on enterprise SaaS,
+                    AI workflows, and scalable Figma design systems. I also code my own frontends so
+                    what ships matches the design.
                 </p>
             </div>
 

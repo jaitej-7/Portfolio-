@@ -1,5 +1,5 @@
-import React, { useRef, useState, useEffect } from 'react';
-import { Canvas, useFrame } from '@react-three/fiber';
+import React, { useRef, useState, useEffect, Suspense } from 'react';
+import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Environment, Float, useGLTF, useAnimations, PresentationControls } from '@react-three/drei';
 import * as THREE from 'three';
 
@@ -9,28 +9,29 @@ const HelicopterModel = () => {
     const { scene, animations } = useGLTF('/radio_helicopter.glb');
     const { actions } = useAnimations(animations, group);
 
-    // Play 'FLY' animation to assemble/animate the model
+    // Disable frustum culling so animated meshes never disappear
     useEffect(() => {
-        if (actions) {
-            // Try to find 'FLY' or fallback to the first one
-            const actionName = Object.keys(actions).find(name => name.toUpperCase() === 'FLY') || Object.keys(actions)[0];
-
-            // Log if specific animation found vs fallback
-            // console.log("Playing animation:", actionName);
-
-            const action = actions[actionName];
-
-            if (action) {
-                action.reset().fadeIn(0.5).play();
+        if (!scene) return;
+        scene.traverse((obj) => {
+            if (obj.isMesh) {
+                obj.frustumCulled = false;
             }
+        });
+    }, [scene]);
+
+    // Play 'FLY' animation cleanly on loop
+    useEffect(() => {
+        if (!actions) return;
+        const actionName = Object.keys(actions).find(name => name.toUpperCase() === 'FLY') || Object.keys(actions)[0];
+        const action = actions[actionName];
+
+        if (action) {
+            action.reset().setLoop(THREE.LoopRepeat, Infinity).fadeIn(0.3).play();
         }
         return () => {
-            // Cleanup
+            if (action) action.fadeOut(0.2);
         };
     }, [actions]);
-
-    // Use scene directly (no clone needed for singleton) to ensure animations bind correctly
-    // const clonedScene = React.useMemo(() => scene.clone(), [scene]);
 
     return (
         <group ref={group} dispose={null}>
@@ -178,6 +179,7 @@ const HelicopterScene = () => {
     const [activeSection, setActiveSection] = useState('home');
     const [isMobile, setIsMobile] = useState(false);
     const [isLaptop, setIsLaptop] = useState(false);
+    const [contextLost, setContextLost] = useState(false);
 
     useEffect(() => {
         const handleResize = () => {
@@ -207,21 +209,41 @@ const HelicopterScene = () => {
         };
     }, []);
 
+    if (contextLost) {
+        return null;
+    }
+
     return (
         <div className="fixed inset-0 pointer-events-none z-50">
             {/* Z-50 to be on top, but pointer-events-none to click through */}
             <Canvas
+                dpr={[1, 1.5]}
                 camera={{ position: [0, 0, 10], fov: 45 }}
+                gl={{ antialias: true, powerPreference: 'low-power', preserveDrawingBuffer: false }}
                 style={{ pointerEvents: 'none' }}
+                onCreated={({ gl }) => {
+                    const canvas = gl.domElement;
+                    canvas.addEventListener('webglcontextlost', (e) => {
+                        e.preventDefault();
+                        setContextLost(true);
+                    }, false);
+                    canvas.addEventListener('webglcontextrestored', () => {
+                        setContextLost(false);
+                    }, false);
+                }}
             >
                 <ambientLight intensity={1.5} />
-                <directionalLight position={[10, 10, 5]} intensity={2} castShadow />
+                <directionalLight position={[10, 10, 5]} intensity={2} />
                 <pointLight position={[-10, -10, -5]} intensity={1} color="#FFD700" />
 
-                <SceneContent activeSection={activeSection} isMobile={isMobile} isLaptop={isLaptop} />
+                <Suspense fallback={null}>
+                    <SceneContent activeSection={activeSection} isMobile={isMobile} isLaptop={isLaptop} />
+                </Suspense>
 
-                {/* Environment for realistic reflections if the model supports it */}
-                <Environment preset="city" />
+                {/* Isolated Suspense so HDR loading never hides the helicopter */}
+                <Suspense fallback={null}>
+                    <Environment preset="city" />
+                </Suspense>
             </Canvas>
         </div>
     );

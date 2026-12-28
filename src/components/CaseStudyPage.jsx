@@ -22,10 +22,7 @@ const PlaceholderComingSoon = ({ text, imageSrc }) => {
                     <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px]"></div>
                 </>
             ) : (
-                <>
-                    <div className="absolute top-[-20%] left-[-10%] w-[50%] h-[50%] bg-blue-400/20 rounded-full filter blur-[80px] pointer-events-none"></div>
-                    <div className="absolute bottom-[-20%] right-[-10%] w-[50%] h-[50%] bg-purple-400/20 rounded-full filter blur-[80px] pointer-events-none"></div>
-                </>
+                <div className="absolute inset-0 bg-gray-50" />
             )}
             
             <div className="relative z-10 flex flex-col items-center p-8 text-center">
@@ -200,7 +197,7 @@ const CaseStudyPage = () => {
                                 <User size={18} />
                             </div>
                             <div>
-                                <span className="text-[10px] uppercase tracking-widest text-gray-400 font-bold block mb-1">Role</span>
+                                <span className="text-xs uppercase tracking-widest text-gray-600 font-bold block mb-1">Role</span>
                                 <p className="text-gray-900 font-semibold text-sm leading-snug">{project.role}</p>
                             </div>
                         </div>
@@ -211,7 +208,7 @@ const CaseStudyPage = () => {
                                 <Calendar size={18} />
                             </div>
                             <div>
-                                <span className="text-[10px] uppercase tracking-widest text-gray-400 font-bold block mb-1">Timeline</span>
+                                <span className="text-xs uppercase tracking-widest text-gray-600 font-bold block mb-1">Timeline</span>
                                 <p className="text-gray-900 font-semibold text-sm leading-snug">{project.timeline}</p>
                             </div>
                         </div>
@@ -222,7 +219,7 @@ const CaseStudyPage = () => {
                                 <Target size={18} />
                             </div>
                             <div>
-                                <span className="text-[10px] uppercase tracking-widest text-gray-400 font-bold block mb-1">Objective</span>
+                                <span className="text-xs uppercase tracking-widest text-gray-600 font-bold block mb-1">Objective</span>
                                 <p className="text-gray-900 font-semibold text-sm leading-snug">{project.goal}</p>
                             </div>
                         </div>
@@ -312,7 +309,7 @@ const CaseStudyPage = () => {
                                             
                                             {/* Left Column: The Problem Encountered */}
                                             <div className="w-full lg:w-1/2 lg:sticky lg:top-28 self-start py-2 lg:py-4">
-                                                <span className="text-[10px] uppercase tracking-widest text-gray-400 font-bold mb-2 block">Case 0{index + 1} — Friction Point</span>
+                                                <span className="text-xs uppercase tracking-widest text-gray-600 font-bold mb-2 block">Case 0{index + 1} — Friction Point</span>
                                                 <h3 className="text-2xl font-bold text-gray-900 mb-4">{ux.context}</h3>
                                                 <p className="text-gray-700 text-sm leading-relaxed">{ux.problem}</p>
                                             </div>
@@ -320,9 +317,9 @@ const CaseStudyPage = () => {
                                             {/* Right Column: The Solution, Approach & Metric */}
                                             <div className="w-full lg:w-1/2 flex flex-col gap-6">
                                                 <div>
-                                                    <span className="text-[10px] uppercase tracking-widest text-green-600 font-bold block mb-3">UX Solution & Applied Approach</span>
+                                                    <span className="text-xs uppercase tracking-widest text-green-700 font-bold block mb-3">UX Solution & Applied Approach</span>
                                                     <div className="mb-3">
-                                                        <span className="inline-block bg-blue-50 text-blue-700 text-[9px] font-bold uppercase tracking-widest px-2.5 py-1 rounded border border-blue-100">
+                                                        <span className="inline-block bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded border border-blue-100">
                                                             Framework: {ux.law}
                                                         </span>
                                                     </div>
@@ -333,7 +330,7 @@ const CaseStudyPage = () => {
                                                 <div className="bg-blue-50/40 p-4 rounded-md border border-blue-100 flex items-center gap-3">
                                                     <div className="w-2 h-2 rounded-full bg-blue-500 shrink-0"></div>
                                                     <div>
-                                                        <span className="text-[9px] uppercase tracking-widest text-blue-500 font-bold block mb-0.5">Cognitive Load Reduction</span>
+                                                        <span className="text-xs uppercase tracking-widest text-blue-700 font-bold block mb-0.5">Cognitive Load Reduction</span>
                                                         <p className="text-blue-900 text-sm font-semibold">{ux.reduction}</p>
                                                     </div>
                                                 </div>

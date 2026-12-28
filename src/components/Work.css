@@ -92,10 +92,10 @@
 .case-study-tag {
     display: inline-block;
     padding: 2px 8px;
-    border: 1px solid #e5e7eb;
+    border: 1px solid #d1d5db;
     border-radius: 6px;
-    font-size: 0.70rem;
-    color: #9ca3af;
+    font-size: 0.75rem;
+    color: #4b5563;
     background-color: #fff;
     font-weight: 500;
     margin: 0;
