@@ -43,6 +43,7 @@ const HelicopterModel = () => {
 // --- Scene Container with Logic ---
 const SceneContent = ({ activeSection, isMobile, isLaptop }) => {
     const heliRef = useRef();
+    const initialized = useRef(false);
 
     useFrame((state) => {
         if (!heliRef.current) return;
@@ -136,6 +137,15 @@ const SceneContent = ({ activeSection, isMobile, isLaptop }) => {
             // Move slightly towards mouse
             targetPos.x += mouseX * (isLaptop ? 1.0 : 1.5); // Less movement on small screens
             targetPos.y += mouseY * (isLaptop ? 1.0 : 1.5);
+        }
+
+        // Snap to target on first frame so the model appears immediately instead of easing in late
+        if (!initialized.current) {
+            heliRef.current.position.set(targetPos.x, targetPos.y, targetPos.z);
+            heliRef.current.rotation.set(targetRot.x, targetRot.y, targetRot.z);
+            heliRef.current.scale.setScalar(targetScale);
+            initialized.current = true;
+            return;
         }
 
         // Smoothly interpolate current position to target
