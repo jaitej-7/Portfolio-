@@ -81,6 +81,11 @@ const SceneContent = ({ activeSection, isMobile, isLaptop }) => {
                     targetRot = { x: 0.1, y: -0.9, z: 0.1 };
                     targetScale = 0.8;
                     break;
+                case 'achievements':
+                    targetPos = { x: -5.5, y: 0.7, z: 0 };
+                    targetRot = { x: 0, y: 0.8, z: -0.1 };
+                    targetScale = 1.1;
+                    break;
                 case 'contact':
                     targetPos = { x: 0, y: 0.5, z: 3 };
                     targetRot = { x: 0.1, y: 0, z: 0 };
@@ -109,6 +114,11 @@ const SceneContent = ({ activeSection, isMobile, isLaptop }) => {
                     targetPos = { x: 6.5, y: 1.5, z: 1 };
                     targetRot = { x: 0.1, y: -0.9, z: 0.1 };
                     targetScale = 1;
+                    break;
+                case 'achievements':
+                    targetPos = { x: -6, y: 0.2, z: 0 };
+                    targetRot = { x: 0, y: 0.8, z: -0.1 };
+                    targetScale = 1.5;
                     break;
                 case 'contact':
                     targetPos = { x: 0, y: 0.5, z: 3 };

@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import Header from './Header';
 import BottomNavBar from './BottomNavBar';
 import InfiniteCanvas from './InfiniteCanvas';
@@ -6,10 +6,12 @@ import Hero from './Hero';
 import AboutMe from './AboutMe';
 import Experience from './Experience';
 import Work from './Work';
+import Achievements from './Achievements';
 import Contact from './Contact';
-import HelicopterScene from './HelicopterScene';
 import SEO from './SEO';
 import { useSEO } from '../hooks/useSEO';
+
+const HelicopterScene = lazy(() => import('./HelicopterScene'));
 
 const CanvasHome = () => {
   const [canvasPosition, setCanvasPosition] = React.useState(null);
@@ -42,6 +44,9 @@ const CanvasHome = () => {
   const WORK_POS_Y = typeof window !== 'undefined' ? window.innerHeight * 3.3 : 2400;
   const WORK_SECTION_HEIGHT = '100vh'; // Customize viewport height for Work section
 
+  const ACHIEVEMENTS_POS_X = 1500;
+  const ACHIEVEMENTS_POS_Y = typeof window !== 'undefined' ? window.innerHeight * 3.3 : 2400;
+
   const CONTACT_POS_X = 3500;
   const CONTACT_POS_Y = typeof window !== 'undefined' ? window.innerHeight * 1.1 : 800;
   const CONTACT_SECTION_HEIGHT = '100vh'; // Customize viewport height for Contact section
@@ -60,6 +65,9 @@ const CanvasHome = () => {
       } else if (hash === '#work') {
         setCanvasPosition({ x: -WORK_POS_X, y: -WORK_POS_Y, trigger });
         setCurrentSection('work');
+      } else if (hash === '#achievements') {
+        setCanvasPosition({ x: -ACHIEVEMENTS_POS_X, y: -ACHIEVEMENTS_POS_Y, trigger });
+        setCurrentSection('achievements');
       } else if (hash === '#contact') {
         setCanvasPosition({ x: -CONTACT_POS_X, y: -CONTACT_POS_Y, trigger });
         setCurrentSection('contact');
@@ -90,6 +98,9 @@ const CanvasHome = () => {
     } else if (hashId === '#work') {
       setCanvasPosition({ x: -WORK_POS_X, y: -WORK_POS_Y, trigger });
       setCurrentSection('work');
+    } else if (hashId === '#achievements') {
+      setCanvasPosition({ x: -ACHIEVEMENTS_POS_X, y: -ACHIEVEMENTS_POS_Y, trigger });
+      setCurrentSection('achievements');
     } else if (hashId === '#contact') {
       setCanvasPosition({ x: -CONTACT_POS_X, y: -CONTACT_POS_Y, trigger });
       setCurrentSection('contact');
@@ -107,6 +118,8 @@ const CanvasHome = () => {
         return { title: 'Experience', description: 'Explore my professional journey and timeline.' };
       case 'work':
         return { title: 'My Work', description: 'A showcase of my recent design projects and case studies.' };
+      case 'achievements':
+        return { title: 'Achievements', description: 'Hackathon wins and certifications earned by Jai Tej.' };
       case 'contact':
         return { title: 'Contact', description: 'Get in touch with me for collaborations and opportunities.' };
       default:
@@ -128,7 +141,9 @@ const CanvasHome = () => {
         onZoomReset={handleZoomReset}
         currentScale={scale}
       />
-      <HelicopterScene />
+      <Suspense fallback={null}>
+        <HelicopterScene />
+      </Suspense>
 
       <InfiniteCanvas targetPosition={canvasPosition} scale={scale}>
 
@@ -181,6 +196,22 @@ const CanvasHome = () => {
         >
           <div className="pointer-events-auto w-full flex justify-center">
             <Work />
+          </div>
+        </div>
+
+        {/* Achievements Section */}
+        <div
+          className="absolute z-10 w-full flex justify-center pointer-events-none"
+          style={{
+            left: ACHIEVEMENTS_POS_X,
+            top: ACHIEVEMENTS_POS_Y,
+            height: '100vh',
+            alignItems: 'center',
+            display: 'flex'
+          }}
+        >
+          <div className="pointer-events-auto w-full flex justify-center">
+            <Achievements />
           </div>
         </div>
 

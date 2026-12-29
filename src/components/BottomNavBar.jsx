@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { User, Briefcase, PenTool, Phone, Minus, Plus, HelpCircle, Home, RotateCcw, MessageSquare } from 'lucide-react';
+import { User, Briefcase, PenTool, Award, Phone, Minus, Plus, HelpCircle, Home, RotateCcw, MessageSquare } from 'lucide-react';
 
 const BottomNavBar = ({ onNavigate, onZoomIn, onZoomOut, onZoomReset, currentScale = 1, isCaseStudy = false }) => {
     const [activeTab, setActiveTab] = useState(isCaseStudy ? '#work' : '');
@@ -10,7 +10,7 @@ const BottomNavBar = ({ onNavigate, onZoomIn, onZoomOut, onZoomReset, currentSca
 
         const handleHashChange = () => {
             const hash = window.location.hash;
-            if (['#home', '#about', '#experience', '#work', '#contact'].includes(hash)) {
+            if (['#home', '#about', '#experience', '#work', '#achievements', '#contact'].includes(hash)) {
                 setActiveTab(hash);
             } else {
                 setActiveTab('');
@@ -29,6 +29,7 @@ const BottomNavBar = ({ onNavigate, onZoomIn, onZoomOut, onZoomReset, currentSca
         { id: '#about', icon: User, label: 'About', isLucide: true },
         { id: '#experience', icon: Briefcase, label: 'Experience', isLucide: true },
         { id: '#work', icon: PenTool, label: 'Work', isLucide: true },
+        { id: '#achievements', icon: Award, label: 'Achievements', isLucide: true },
         { id: '#contact', icon: Phone, label: 'Contact', isLucide: true },
     ];
 
