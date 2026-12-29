@@ -20,14 +20,12 @@ const AboutMe = () => {
             {/* Right Column: Content */}
             <div className="content-wrapper">
                 <h2 className="about-headline">
-                    I’m Jai Tej, a product designer <br className="hidden md:block" />
-                    building clear software for <br className="hidden md:block" />
-                    complex teams
+                    Hi, I’m Jai Tej — UI/UX Engineer <br className="hidden md:block" />
+                    &amp; Product Designer
                 </h2>
                 <p className="about-description">
-                    I’m a UI/UX &amp; Product Designer based in Hyderabad focused on enterprise SaaS,
-                    AI workflows, and scalable Figma design systems. I also code my own frontends so
-                    what ships matches the design.
+                    3 years designing SaaS platforms, design systems, and AI workflows in Hyderabad.
+                    I bridge design and code using Figma, MCPs, and modern front-end tools.
                 </p>
             </div>
 

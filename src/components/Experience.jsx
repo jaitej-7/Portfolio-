@@ -11,9 +11,9 @@ const experienceData = [
         id: 1,
         company: "G A Digital Solutions",
         logo: GADigitalLogo,
-        role: "UI/UX Designer",
+        role: "UI/UX Engineer",
         date: "Feb 2025 - Present",
-        desc: "Led end-to-end UI/UX for AI-driven SaaS platforms like GA Grid and HireSync, focusing on complex workflow optimization. Built the Quantum Design System (QDS), reducing developer handoff time by 30%, and designed GradArena.ai using AI-assisted workflows."
+        desc: "Led UI/UX for GA Grid, HireSync, FieldSync, MD BoardPrep, and GradArena. Built Quantum Design System (30% faster handoff) and cut dev workload 33.3% with MCPs."
     },
     {
         id: 2,
@@ -21,7 +21,7 @@ const experienceData = [
         logo: TechpixeLogo,
         role: "UX/UI Designer Executive",
         date: "Jul 2024 - Feb 2025",
-        desc: "Designed responsive dashboards and enterprise platforms for Smart AI HR and Asram. Conducted user research and usability testing to drive data-backed design decisions while ensuring pixel-perfect implementation."
+        desc: "Designed AI-powered SaaS dashboards for Smart AI HR, Asram, Bharath Shop, and TWG Suite — boosting engagement by 20%."
     },
     {
         id: 3,
