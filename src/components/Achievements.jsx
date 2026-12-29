@@ -135,20 +135,20 @@ const Achievements = () => {
     };
 
     return (
-        <section className="w-full max-w-5xl mx-auto px-6 py-16 text-center font-['Inter',sans-serif]">
-            <div className="mb-8">
+        <section className="w-full max-w-5xl mx-auto px-4 sm:px-6 pt-24 pb-28 md:pt-14 md:pb-24 text-center font-['Inter',sans-serif]">
+            <div className="mb-5">
                 <FadeUpText
                     text="Achievements, Events & Certifications"
-                    className="text-[28px] md:text-[36px] font-['Noto_Sans'] font-semibold text-[#292929] leading-[1.2] mb-3"
+                    className="text-[22px] sm:text-[26px] md:text-[34px] font-['Noto_Sans'] font-semibold text-[#292929] leading-[1.2] mb-2"
                     delay={0.1}
                 />
-                <p className="text-sm md:text-base text-[#4b5563] max-w-xl mx-auto leading-relaxed">
+                <p className="text-xs sm:text-sm md:text-base text-[#4b5563] max-w-xl mx-auto leading-relaxed">
                     Hackathon wins, design events, and certifications earned along the way.
                 </p>
             </div>
 
-            {/* Category Tabs */}
-            <div className="inline-flex flex-wrap items-center justify-center gap-2 mb-8 p-1 rounded-xl bg-gray-100 border border-gray-200">
+            {/* Category Tabs — single row on mobile */}
+            <div className="inline-flex flex-nowrap items-center justify-start sm:justify-center gap-1 sm:gap-2 mb-5 p-1 rounded-xl bg-gray-100 border border-gray-200 max-w-full overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                 {tabs.map((tab) => {
                     const isActive = activeTab === tab;
                     return (
@@ -156,7 +156,7 @@ const Achievements = () => {
                             key={tab}
                             type="button"
                             onClick={() => setActiveTab(tab)}
-                            className={`px-4 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                            className={`shrink-0 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer whitespace-nowrap ${
                                 isActive
                                     ? 'bg-[#0077b6] text-white shadow-sm'
                                     : 'text-[#374151] hover:bg-white/70'
@@ -269,7 +269,7 @@ const Achievements = () => {
                     </div>
 
                     {maxDots > 1 && (
-                        <div className="flex justify-center items-center gap-2 mt-6">
+                        <div className="flex justify-center items-center gap-2 mt-4">
                             {Array.from({ length: maxDots }).map((_, idx) => (
                                 <button
                                     key={idx}
